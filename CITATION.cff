@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Volatility Analysis and Forecasting Using GARCH Models: Case of TUNindex"
+type: software
+authors:
+  - family-names: Sellaouti
+    given-names: Yasmine
+version: 1.0.0
+date-released: 2026-07-15
+license: MIT
+keywords:
+  - TUNindex
+  - financial econometrics
+  - volatility forecasting
+  - GARCH
+  - FIGARCH
+  - TGARCH
+  - neural network
